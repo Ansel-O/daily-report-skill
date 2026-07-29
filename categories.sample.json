@@ -1,0 +1,12 @@
+{
+  "ambient": ["cloudmusic", "spotify", "lync", "itunes", "music", "qqmusic", "kugou", "kuwo", "foobar", "vlc"],
+  "im": ["dingtalk", "weixin", "wechat", "feishu", "lark", "slack", "telegram", "discord", "qq"],
+  "editor": ["cursor", "code", "devenv", "idea", "webstorm", "sublime", "notepad++", "zed", "codex"],
+  "terminal": ["windowsterminal", "windows terminal", "powershell", "pwsh", "cmd", "iterm", "terminal", "alacritty", "hyper"],
+  "browser": ["chrome", "msedge", "firefox", "brave", "opera", "arc", "safari"],
+  "mail": ["outlook", "thunderbird"],
+  "office": ["winword", "excel", "powerpnt", "wps", "onenote"],
+  "meeting": ["zoom", "wemeet", "tencentmeeting", "webex", "teams"],
+  "design": ["figma", "photoshop", "illustrator", "sketch", "canva"],
+  "mediaHosts": ["youtube", "bilibili", "youtu.be", "youku", "iqiyi", "netflix"]
+}

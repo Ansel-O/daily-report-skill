@@ -1,0 +1,19 @@
+{
+  "locale": "zh-CN",
+  "intervalMinutes": 10,
+  "foregroundPollSeconds": 3,
+  "foregroundWatch": true,
+  "dwellSeconds": 10,
+  "shortInterruptSeconds": 90,
+  "eventScreenshot": true,
+  "eventScreenshotCooldownSeconds": 60,
+  "sessionMaxMinutes": 15,
+  "titleMode": "full",
+  "retentionDays": 30,
+  "imageFormat": "jpg",
+  "jpegQuality": 70,
+  "hashThreshold": 8,
+  "latestHourForce": true,
+  "maxAnalyzeShotsPerDay": 12,
+  "schedulerTaskName": "daily-report-capture"
+}
